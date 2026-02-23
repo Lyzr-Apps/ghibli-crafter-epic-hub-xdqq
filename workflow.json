@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Prompt",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "prompt_enhancer_agent",
+      "type": "Agent",
+      "label": "Prompt Enhancer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c6ae43d224b809ac17d5f",
+      "name": "Prompt Enhancer Agent"
+    },
+    {
+      "id": "image_generator_agent",
+      "type": "Agent",
+      "label": "Image Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c6ae43aff77bf1a4ebd60",
+      "name": "Image Generator Agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "prompt_enhancer_agent"
+    },
+    {
+      "source": "prompt_enhancer_agent",
+      "target": "image_generator_agent"
+    },
+    {
+      "source": "image_generator_agent",
+      "target": "output_node"
+    }
+  ]
+}

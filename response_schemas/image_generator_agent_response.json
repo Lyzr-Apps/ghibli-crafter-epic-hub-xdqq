@@ -1,0 +1,24 @@
+{
+  "agent_name": "Image Generator Agent",
+  "agent_id": "699c6ae43aff77bf1a4ebd60",
+  "description": "Receives the enhanced Ghibli-style prompt and generates a corresponding AI image in Studio Ghibli art style.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "image_description": "string",
+    "style_notes": "string"
+  },
+  "example_response": {
+    "image_description": "Description of the generated image",
+    "style_notes": "Notes about the Ghibli style elements in the image"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

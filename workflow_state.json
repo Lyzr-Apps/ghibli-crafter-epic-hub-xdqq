@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "prompt_enhancer_agent": {
+      "agent_id": "699c6ae43d224b809ac17d5f",
+      "name": "Prompt Enhancer Agent",
+      "has_image_output": false
+    },
+    "image_generator_agent": {
+      "agent_id": "699c6ae43aff77bf1a4ebd60",
+      "name": "Image Generator Agent",
+      "has_image_output": true
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "agent_name": "Prompt Enhancer Agent",
+  "agent_id": "699c6ae43d224b809ac17d5f",
+  "description": "Takes minimal user input and transforms it into a detailed, vivid Ghibli-style image prompt. Adds elements like soft watercolor lighting, pastoral/whimsical atmosphere, hand-drawn textures, Miyazaki-inspired composition, and specific Ghibli aesthetic cues.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "original_prompt": "string",
+    "enhanced_prompt": "string",
+    "mood": "string",
+    "key_elements": "string"
+  },
+  "example_response": {
+    "original_prompt": "The original user input prompt",
+    "enhanced_prompt": "The detailed Ghibli-style enhanced prompt",
+    "mood": "The overall mood/atmosphere of the enhanced prompt",
+    "key_elements": "Comma-separated list of key visual elements added"
+  },
+  "has_module_outputs": false
+}
